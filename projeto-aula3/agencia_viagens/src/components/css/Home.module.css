@@ -1,0 +1,15 @@
+.fundo_home{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.img_mala{
+    width: 400px;
+    height: 400px;
+}
+
+.texto_home{
+    width: 400px;
+    text-align: center;
+}
