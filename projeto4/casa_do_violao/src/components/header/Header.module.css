@@ -1,0 +1,28 @@
+.cabecalho{
+    background-image: url(../../assets/img/guitarras_header.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 300px;
+}
+
+.cabecalho__lista{
+    display: flex;
+    list-style: none;
+    width: 500px;
+    justify-content: space-around;
+    background-color: white;
+    position: absolute;
+    right: 100px;
+    top: 230px;
+    padding: 10px 0;
+}
+
+.cabecalho__lista__item{
+    cursor: pointer;
+    color: rgb(139, 0, 0);
+}
+
+.cabecalho__lista__item:hover{
+    text-decoration: underline;
+}
